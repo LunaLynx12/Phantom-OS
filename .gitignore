@@ -1,0 +1,5 @@
+build/
+*.log
+.qemu_trace
+.DS_Store
+Thumbs.db
